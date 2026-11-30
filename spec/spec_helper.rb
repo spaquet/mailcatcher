@@ -43,9 +43,24 @@ Capybara.register_driver :selenium do |app|
 
   service = Selenium::WebDriver::Service.chrome(**service_args)
 
-  Capybara::Selenium::Driver.new app, browser: :chrome,
+  driver = Capybara::Selenium::Driver.new app, browser: :chrome,
     service: service,
     options: opts
+  driver.singleton_class.prepend(MailCatcherChromeStorageReset)
+  driver
+end
+
+module MailCatcherChromeStorageReset
+  private
+
+  def execute_cdp(command, params = {})
+    super
+  rescue Selenium::WebDriver::Error::InvalidArgumentError
+    # Chrome 158 rejects the wildcard origin used by Capybara 3.40 during reset.
+    raise unless command == 'Storage.clearDataForOrigin' && params[:origin] == '*'
+
+    super(command, params.merge(origin: Capybara.app_host))
+  end
 end
 
 Capybara.configure do |config|
