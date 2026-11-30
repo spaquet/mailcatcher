@@ -5,6 +5,7 @@ on:
     branches: [ main ]
     paths:
       - 'website_src/**'
+      - 'reference/**'
       - '.github/workflows/deploy-docs.yml'
   workflow_dispatch: ~
 

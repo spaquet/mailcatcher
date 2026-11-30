@@ -12,6 +12,7 @@ Install and run:
 
 ## Documentation
 
+- [Full reference for AI assistants](https://spaquet.github.io/mailcatcher/llms-full.txt): Installation, usage, configuration, REST API, and integration guides in one file
 - [Home](https://spaquet.github.io/mailcatcher/): Overview and quick start
 - [Usage](https://spaquet.github.io/mailcatcher/usage/): Command-line options, configuration, and the web interface
 - [Advanced](https://spaquet.github.io/mailcatcher/advanced/): Advanced features and configuration

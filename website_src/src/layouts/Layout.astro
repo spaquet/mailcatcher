@@ -36,6 +36,8 @@ const siteUrl = 'https://spaquet.github.io/mailcatcher';
 
 		{/* Canonical URL */}
 		<link rel="canonical" href={`${siteUrl}/${currentPage === 'home' ? '' : currentPage + '/'}`} />
+		<link rel="alternate" type="text/plain" href={`${siteUrl}/llms.txt`} title="MailCatcher NG summary for AI assistants" />
+		<link rel="alternate" type="text/plain" href={`${siteUrl}/llms-full.txt`} title="MailCatcher NG full reference for AI assistants" />
 
 		{/* Open Graph Tags */}
 		<meta property="og:site_name" content="MailCatcher NG" />
