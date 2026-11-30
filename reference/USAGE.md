@@ -111,7 +111,7 @@ For maximum flexibility, enable both:
 mailcatcher --mcp --plugin --foreground
 ```
 
-For complete setup guide, see [Claude Integration Guide](../CLAUDE_INTEGRATION.md).
+For complete setup guides, see [Claude Plugin Setup](CLAUDE_PLUGIN_SETUP.md) and [MCP Setup](MCP_SETUP.md).
 
 ## Development Mode
 
